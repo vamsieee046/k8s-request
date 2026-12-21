@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: req-Pod
+  name: req-pod
   labels:
     env: dev
 spec:
