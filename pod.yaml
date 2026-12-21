@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: req-Pod
+  labels:
+    env: dev
+spec:
+  containers:
+    - name: req-con
+      image: progrium/stress
+      ports:
+        - containerPort: 80
+          protocol: TCP
+      resources:
+        requests:
+          cpu: 150m
+          memory: 100Mi
+        limits: 
+          cpu: 200m
+          memory: 150Mi
